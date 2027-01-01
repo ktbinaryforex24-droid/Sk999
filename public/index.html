@@ -1,0 +1,48 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<title>SK999 | Premium Gaming Club</title>
+<meta name="description" content="Free-to-play games with virtual coins. No real money.">
+<link href="https://fonts.googleapis.com/css2?family=Cinzel:wght@800&family=Hind+Siliguri:wght@400;600&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+<header>
+  <a class="logo" href="#home">SK<b>999</b></a>
+  <button id="lang">বাংলা</button>
+  <button data-soon data-t="login">Log in</button>
+  <button class="gold" data-soon data-t="register">Register</button>
+</header>
+<main id="home">
+  <div class="slider" id="slider">
+    <div><h1 data-t="h1">Premium Gaming Club</h1><p data-t="p1">Welcome to SK999. Play for fun with virtual coins.</p></div>
+    <div><h2 data-t="h2">Daily free coins</h2><p data-t="p2">Daily rewards open with member accounts.</p></div>
+    <div><h2 data-t="h3">Five VIP levels</h2><p data-t="p3">Climb from Bronze to Diamond by playing.</p></div>
+  </div>
+  <nav class="cats" id="cats"></nav>
+  <section id="games"><h2 data-t="popular">Popular games</h2><div class="grid" id="grid"></div></section>
+  <div class="promos" id="rewards">
+    <article><h3 data-t="reward">Daily rewards</h3><p data-t="p2">Daily rewards open with member accounts.</p></article>
+    <article><h3 data-t="free">Free to play</h3><p data-t="freep">Coins have no cash value and cannot be bought or withdrawn.</p></article>
+  </div>
+  <section><h2 data-t="vip">VIP membership</h2><ol class="vip"><li>Bronze</li><li>Silver</li><li>Gold</li><li>Platinum</li><li>Diamond</li></ol></section>
+  <section id="news"><h2 data-t="news">Announcements</h2><p class="card" data-t="newsp">SK999 is being built. Accounts and games are not open yet.</p></section>
+  <footer>
+    <button data-page="about">About</button><button data-page="contact">Contact</button>
+    <button data-page="privacy">Privacy Policy</button><button data-page="terms">Terms</button>
+    <p>© 2027 SK999</p>
+  </footer>
+</main>
+<nav class="tabs">
+  <a href="#home">🏠<span data-t="home">Home</span></a>
+  <a href="#games">🎮<span data-t="gamesTab">Games</span></a>
+  <button data-soon>📊<span data-t="activity">Activity</span></button>
+  <a href="#rewards">🎁<span data-t="rewardsTab">Rewards</span></a>
+  <button data-soon>👤<span data-t="account">Account</span></button>
+</nav>
+<dialog id="box"><p id="msg"></p><form method="dialog"><button class="gold">OK</button></form></dialog>
+<script src="js/app.js"></script>
+</body>
+</html>
